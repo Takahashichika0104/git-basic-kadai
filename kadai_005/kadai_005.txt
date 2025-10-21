@@ -3,12 +3,17 @@ C:\Users\USER>cd C:\Users\USER\OneDrive\ドキュメント\侍エンジニア\Gi
 C:\Users\USER\OneDrive\ドキュメント\侍エンジニア\Git\git_challenge>git init
 Initialized empty Git repository in C:/Users/USER/OneDrive/ドキュメント/侍エンジニア/Git/git_challenge/.git/
 
+hello_world.txtを作成
+「hello_world！」テキストを追記
+
 C:\Users\USER\OneDrive\ドキュメント\侍エンジニア\Git\git_challenge>git add hello_world.txt
 
 C:\Users\USER\OneDrive\ドキュメント\侍エンジニア\Git\git_challenge>git commit -m "hello_world.txtを追加"
 [main (root-commit) be44734] hello_world.txtを追加
  1 file changed, 1 insertion(+)
  create mode 100644 hello_world.txt
+
+「こんにちは、世界！」テキストを追記
 
 C:\Users\USER\OneDrive\ドキュメント\侍エンジニア\Git\git_challenge>git add hello_world.txt
 
